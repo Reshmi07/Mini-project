@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name=" edge(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="Mininew2.Minijavapro">
+        <methods>
+          <include name="test5"/>
+          <include name="test4"/>
+          <include name="test3"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- Mininew2.Minijavapro -->
+    </classes>
+  </test> <!--  edge(failed) -->
+</suite> <!-- Failed suite [Suite] -->
